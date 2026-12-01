@@ -14,3 +14,4 @@ stylua = 'latest'
 
 pipx = 'latest'
 'pipx:debugpy' = 'latest'
+ast-grep = "latest"
