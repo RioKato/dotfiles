@@ -5,11 +5,12 @@ npm pkg delete 'scripts'
 npm pkg set 'main'='build/main.js'
 npm pkg set 'scripts.prestart'='npx tsc'
 npm pkg set 'scripts.start'='frida -l build/main.js EXECUTABLE'
-npm install --save-dev typescript @types/frida-gum
+npm install --save-dev typescript@6 @types/frida-gum
 
 cat > tsconfig.json <<END
 {
   "compilerOptions": {
+    "types": ["frida-gum"],
     "target": "es6",
     "module": "es6",
     "rootDir": "src",
