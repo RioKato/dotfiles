@@ -1,0 +1,8 @@
+#!/bin/sh
+
+docker mcp gateway run \
+    --profile default \
+    --transport streaming \
+    --host 127.0.0.1 \
+    --port 8080 \
+    --allow-unauthenticated
