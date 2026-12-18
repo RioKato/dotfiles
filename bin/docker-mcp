@@ -5,4 +5,5 @@ docker mcp gateway run \
     --transport streaming \
     --host 127.0.0.1 \
     --port 8080 \
-    --allow-unauthenticated
+    --allow-unauthenticated \
+    --block-secrets=false
